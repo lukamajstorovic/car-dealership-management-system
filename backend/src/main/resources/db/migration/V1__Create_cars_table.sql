@@ -1,0 +1,7 @@
+CREATE TABLE cars (
+    id BIGSERIAL PRIMARY KEY,
+    brand VARCHAR(255) NOT NULL,
+    model VARCHAR(255) NOT NULL,
+    year INTEGER,
+    price DOUBLE PRECISION
+);
